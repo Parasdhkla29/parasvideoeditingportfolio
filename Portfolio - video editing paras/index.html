@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paras | Premier Video Editor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Stack Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    <div class="noise-overlay"></div>
+
+    <nav class="navbar">
+        <div class="logo">PARAS<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#stack">Stack</a></li>
+            <li><a href="mailto:work.parasdhakla@gmail.com" class="btn-primary">Hire Me</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content fade-in-up">
+            <p class="hero-kicker">Video Editor based in Remote</p>
+            <h1 class="hero-title">
+                <span>ELEVATING</span><br>
+                <span class="text-italic">CREATOR</span><br>
+                <span>CONTENT.</span>
+            </h1>
+            <p class="hero-subtitle">High-retention editing for top-tier creators. Transforming raw footage into
+                engaging, algorithmic-driven narratives.</p>
+
+            <div class="hero-cta">
+                <a href="#work" class="btn-primary magnetic">Explore Work</a>
+                <a href="https://wa.me/447517764492" class="btn-text magnetic" target="_blank">Contact Me <i
+                        class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="stats-row fade-in delay-2">
+                <div class="stat-box">
+                    <h3>1M+</h3>
+                    <p>Views Driven</p>
+                </div>
+                <div class="stat-box">
+                    <h3>60+</h3>
+                    <p>Reels Delivered</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <!-- Premium minimal timeline abstraction -->
+            <div class="ui-abstraction">
+                <div class="ui-header">
+                    <div class="ui-dots"><span></span><span></span><span></span></div>
+                    <div class="ui-title">Sequence 01</div>
+                </div>
+                <div class="ui-body">
+                    <div class="ui-track">
+                        <div class="ui-clip w-60"></div>
+                        <div class="ui-clip w-30"></div>
+                    </div>
+                    <div class="ui-track">
+                        <div class="ui-clip w-40 accent"></div>
+                    </div>
+                    <div class="ui-track">
+                        <div class="ui-clip w-80 half-opacity"></div>
+                    </div>
+                    <div class="ui-playhead"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="creators" class="creators-section">
+        <div class="container fade-in">
+            <div class="section-header">
+                <h2>SELECTED <br>COLLABORATIONS</h2>
+            </div>
+        </div>
+
+        <div class="carousel-container mt-4">
+            <div class="carousel-track">
+                <!-- Set 1 -->
+                <div class="creator-card">
+                    <a href="https://www.instagram.com/anshmehra.in/?hl=en" target="_blank"
+                        style="display: block; width: 100%; height: 100%; text-decoration: none;">
+                        <img src="assets/Ansh mehra.jpg" alt="Ansh Mehra">
+                        <div class="creator-info">
+                            <h4>@anshmehra.in</h4>
+                        </div>
+                    </a>
+                </div>
+                <div class="creator-card">
+                    <a href="https://www.instagram.com/aiadventureryt/?hl=en" target="_blank"
+                        style="display: block; width: 100%; height: 100%; text-decoration: none;">
+                        <img src="assets/Ai adventure.jpg" alt="AI Adventure">
+                        <div class="creator-info">
+                            <h4>@aiadventureryt</h4>
+                        </div>
+                    </a>
+                </div>
+                <div class="creator-card">
+                    <a href="https://www.instagram.com/ai_ankitarora/?hl=en" target="_blank"
+                        style="display: block; width: 100%; height: 100%; text-decoration: none;">
+                        <img src="assets/ankit arora.jpg" alt="Ankit Arora">
+                        <div class="creator-info">
+                            <h4>@ai_ankitarora</h4>
+                        </div>
+                    </a>
+                </div>
+                <div class="creator-card">
+                    <a href="https://www.instagram.com/rrishijain/?hl=en" target="_blank"
+                        style="display: block; width: 100%; height: 100%; text-decoration: none;">
+                        <img src="assets/rishi jain.jpg" alt="Rishi Jain">
+                        <div class="creator-info">
+                            <h4>@rrishijain</h4>
+                        </div>
+                    </a>
+                </div>
+                <div class="creator-card">
+                    <a href="https://www.stage.in/" target="_blank"
+                        style="display: block; width: 100%; height: 100%; text-decoration: none;">
+                        <img src="assets/stage.png" alt="STAGE"
+                            style="object-fit: contain; background: #0a0a0a; padding: 2rem;">
+                        <div class="creator-info">
+                            <h4>STAGE</h4>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Set 2 (Duplicates for infinite marquee) -->
+                <div class="creator-card">
+                    <a href="https://www.instagram.com/anshmehra.in/?hl=en" target="_blank"
+                        style="display: block; width: 100%; height: 100%; text-decoration: none;">
+                        <img src="assets/Ansh mehra.jpg" alt="Ansh Mehra">
+                        <div class="creator-info">
+                            <h4>@anshmehra.in</h4>
+                        </div>
+                    </a>
+                </div>
+                <div class="creator-card">
+                    <a href="https://www.instagram.com/aiadventureryt/?hl=en" target="_blank"
+                        style="display: block; width: 100%; height: 100%; text-decoration: none;">
+                        <img src="assets/Ai adventure.jpg" alt="AI Adventure">
+                        <div class="creator-info">
+                            <h4>@aiadventureryt</h4>
+                        </div>
+                    </a>
+                </div>
+                <div class="creator-card">
+                    <a href="https://www.instagram.com/ai_ankitarora/?hl=en" target="_blank"
+                        style="display: block; width: 100%; height: 100%; text-decoration: none;">
+                        <img src="assets/ankit arora.jpg" alt="Ankit Arora">
+                        <div class="creator-info">
+                            <h4>@ai_ankitarora</h4>
+                        </div>
+                    </a>
+                </div>
+                <div class="creator-card">
+                    <a href="https://www.instagram.com/rrishijain/?hl=en" target="_blank"
+                        style="display: block; width: 100%; height: 100%; text-decoration: none;">
+                        <img src="assets/rishi jain.jpg" alt="Rishi Jain">
+                        <div class="creator-info">
+                            <h4>@rrishijain</h4>
+                        </div>
+                    </a>
+                </div>
+                <div class="creator-card">
+                    <a href="https://www.stage.in/" target="_blank"
+                        style="display: block; width: 100%; height: 100%; text-decoration: none;">
+                        <img src="assets/stage.png" alt="STAGE"
+                            style="object-fit: contain; background: #0a0a0a; padding: 2rem;">
+                        <div class="creator-info">
+                            <h4>STAGE</h4>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="values" class="values-section">
+        <div class="container fade-in">
+            <div class="section-header">
+                <h2>THE APPROACH</h2>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="values-grid">
+                <div class="value-card fade-in-up delay-1">
+                    <div class="value-number">01</div>
+                    <h3>Retention Architecture</h3>
+                    <p>Every cut, zoom, and sound effect is meticulously placed to hold viewer attention, optimizing for
+                        the algorithmic watch-time metrics that drive vitality.</p>
+                </div>
+                <div class="value-card fade-in-up delay-2">
+                    <div class="value-number">02</div>
+                    <h3>Pacing & Rhythm</h3>
+                    <p>Editing is musical. I treat dialogue and B-roll as percussion, creating a sub-conscious flow that
+                        feels incredibly satisfying to watch.</p>
+                </div>
+                <div class="value-card fade-in-up delay-3">
+                    <div class="value-number">03</div>
+                    <h3>Premium Finish</h3>
+                    <p>Color grading that matches cinema cameras, alongside pristine audio leveling. Elevating
+                        smartphone footage into broadcast-quality content.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="work" class="work-section">
+        <div class="container fade-in">
+            <div class="section-header">
+                <h2>FEATURED WORKS</h2>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="portfolio-grid mt-4">
+                <!-- Reel 1 -->
+                <div class="portfolio-item fade-in magnetic-card">
+                    <a href="https://www.instagram.com/reel/DVY4bJJjUKX/?igsh=MWZrMmFmcG9xZzYwbQ==" target="_blank"
+                        style="display: block; width: 100%; height: 100%;">
+                        <img src="assets/cover1 .jpg" alt="Reel 1">
+                        <div class="portfolio-overlay">
+                            <i class="fa-solid fa-play"></i>
+                            <h4>Instagram Reel</h4>
+                        </div>
+                    </a>
+                </div>
+                <!-- Reel 2 -->
+                <div class="portfolio-item fade-in delay-1 magnetic-card">
+                    <a href="https://www.instagram.com/reel/DVbb7hBkR0m/?igsh=ZjY3eG8wODA5Z3Jy" target="_blank"
+                        style="display: block; width: 100%; height: 100%;">
+                        <img src="assets/cover2.jpg" alt="Reel 2">
+                        <div class="portfolio-overlay">
+                            <i class="fa-solid fa-play"></i>
+                            <h4>Instagram Reel</h4>
+                        </div>
+                    </a>
+                </div>
+                <!-- Reel 3 -->
+                <div class="portfolio-item fade-in delay-2 magnetic-card">
+                    <a href="https://www.instagram.com/reel/DVdpxUfmDi_/?igsh=ZTBhZ204M3JvZW16" target="_blank"
+                        style="display: block; width: 100%; height: 100%;">
+                        <img src="assets/cover3.jpg" alt="Reel 3">
+                        <div class="portfolio-overlay">
+                            <i class="fa-solid fa-play"></i>
+                            <h4>Instagram Reel</h4>
+                        </div>
+                    </a>
+                </div>
+                <!-- Reel 4 -->
+                <div class="portfolio-item fade-in delay-3 magnetic-card">
+                    <a href="https://www.instagram.com/reel/DVEN5WqlFIW/?igsh=MTcwZTRsYjQxcDRmaw==" target="_blank"
+                        style="display: block; width: 100%; height: 100%;">
+                        <img src="assets/cover4.jpg" alt="Reel 4">
+                        <div class="portfolio-overlay">
+                            <i class="fa-solid fa-play"></i>
+                            <h4>Instagram Reel</h4>
+                        </div>
+                    </a>
+                </div>
+                <!-- Reel 5 -->
+                <div class="portfolio-item fade-in magnetic-card">
+                    <a href="https://www.instagram.com/reel/DVJArA3DpBl/?igsh=aGl4cHV2bWZ1cTRz" target="_blank"
+                        style="display: block; width: 100%; height: 100%;">
+                        <img src="assets/cover5.jpg" alt="Reel 5">
+                        <div class="portfolio-overlay">
+                            <i class="fa-solid fa-play"></i>
+                            <h4>Instagram Reel</h4>
+                        </div>
+                    </a>
+                </div>
+                <!-- Reel 6 -->
+                <div class="portfolio-item fade-in delay-1 magnetic-card">
+                    <a href="https://www.instagram.com/reel/DVLmrreEdtc/?igsh=MW1sMml0dTJkeTBweg==" target="_blank"
+                        style="display: block; width: 100%; height: 100%;">
+                        <img src="assets/cover6.jpg" alt="Reel 6">
+                        <div class="portfolio-overlay">
+                            <i class="fa-solid fa-play"></i>
+                            <h4>Instagram Reel</h4>
+                        </div>
+                    </a>
+                </div>
+                <!-- Reel 7 -->
+                <div class="portfolio-item fade-in delay-2 magnetic-card">
+                    <a href="https://www.instagram.com/reel/DOf2lB9D8Y3/?igsh=ODQ5aTlpdmhidjIz" target="_blank"
+                        style="display: block; width: 100%; height: 100%;">
+                        <img src="assets/cover7.jpg" alt="Reel 7">
+                        <div class="portfolio-overlay">
+                            <i class="fa-solid fa-play"></i>
+                            <h4>Instagram Reel</h4>
+                        </div>
+                    </a>
+                </div>
+                <!-- Reel 8 -->
+                <div class="portfolio-item fade-in delay-3 magnetic-card">
+                    <a href="https://www.instagram.com/reel/DUlU4F4gOiY/?igsh=bThvMHA4NXp1NXZo" target="_blank"
+                        style="display: block; width: 100%; height: 100%;">
+                        <img src="assets/cover8.jpg" alt="Reel 8">
+                        <div class="portfolio-overlay">
+                            <i class="fa-solid fa-play"></i>
+                            <h4>Instagram Reel</h4>
+                        </div>
+                    </a>
+                </div>
+                <!-- Reel 9 -->
+                <div class="portfolio-item fade-in magnetic-card">
+                    <a href="https://www.instagram.com/reel/DUqYagNAICs/?igsh=a3FsNW0yYjRsMDF3" target="_blank"
+                        style="display: block; width: 100%; height: 100%;">
+                        <img src="assets/cover9.jpg" alt="Reel 9">
+                        <div class="portfolio-overlay">
+                            <i class="fa-solid fa-play"></i>
+                            <h4>Instagram Reel</h4>
+                        </div>
+                    </a>
+                </div>
+                <!-- Reel 10 -->
+                <div class="portfolio-item fade-in delay-1 magnetic-card">
+                    <a href="https://www.instagram.com/reel/DUtFBncAA9I/?igsh=MTAydWRoMTVscnF3Mw==" target="_blank"
+                        style="display: block; width: 100%; height: 100%;">
+                        <img src="assets/cover10.jpg" alt="Reel 10">
+                        <div class="portfolio-overlay">
+                            <i class="fa-solid fa-play"></i>
+                            <h4>Instagram Reel</h4>
+                        </div>
+                    </a>
+                </div>
+                <!-- Reel 11 -->
+                <div class="portfolio-item fade-in delay-2 magnetic-card">
+                    <a href="https://www.instagram.com/reel/DVL5HFSCK_K/?igsh=MTgzbW81aXhtczg1NQ==" target="_blank"
+                        style="display: block; width: 100%; height: 100%;">
+                        <img src="assets/cover11.jpg" alt="Reel 11">
+                        <div class="portfolio-overlay">
+                            <i class="fa-solid fa-play"></i>
+                            <h4>Instagram Reel</h4>
+                        </div>
+                    </a>
+                </div>
+                <!-- Card 12: Much More -->
+                <div class="portfolio-item fade-in delay-3 magnetic-card"
+                    style="background: #0a0a0a; display: flex; align-items: center; justify-content: center; text-decoration: none; border: 1px solid rgba(255,255,255,0.05);">
+                    <a href="https://www.instagram.com/work.parasdhakla/" target="_blank"
+                        style="display: flex; width: 100%; height: 100%; align-items: center; justify-content: center; text-decoration: none;">
+                        <h4
+                            style="color: #ffffff; font-size: 1.5rem; letter-spacing: 2px; text-transform: uppercase; margin: 0; z-index: 3;">
+                            Much More <i class="fa-solid fa-arrow-right"
+                                style="margin-left: 10px; color: var(--accent-glow);"></i></h4>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stack" class="stack-section">
+        <div class="container fade-in">
+            <div class="section-header">
+                <h2>TOOLSET</h2>
+            </div>
+        </div>
+
+        <div class="container mt-4">
+            <div class="stack-grid">
+                <div class="stack-icon fade-in pr">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/40/Adobe_Premiere_Pro_CC_icon.svg"
+                        alt="Premiere Pro">
+                    <span>Premiere Pro</span>
+                </div>
+                <div class="stack-icon fade-in ae delay-1">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Adobe_After_Effects_CC_icon.svg"
+                        alt="After Effects">
+                    <span>After Effects</span>
+                </div>
+                <div class="stack-icon fade-in davinci delay-2">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/DaVinci_Resolve_Studio.png"
+                        alt="DaVinci Resolve">
+                    <span>Resolve</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="logo">PARAS<span>.</span></div>
+            <p class="footer-kicker">Let's create something extraordinary.</p>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Paras Video Editing. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

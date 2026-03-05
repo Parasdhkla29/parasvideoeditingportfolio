@@ -75,11 +75,15 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Smooth scroll
-    document.querySelectorAll('.nav-links a[href^="#"], .hero-cta a[href^="#"]').forEach(anchor => {
+    document.querySelectorAll('.nav-links a[href^="#"], .hero-cta a[href^="#"], .side-nav-links a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function (e) {
             e.preventDefault();
             const targetId = this.getAttribute('href');
             if (targetId === '#') return;
+
+            // Close side nav if open
+            sideNav.classList.remove('open');
+            sideNavOverlay.classList.remove('open');
 
             const targetElement = document.querySelector(targetId);
             if (targetElement) {
@@ -90,4 +94,24 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
+
+    // Hamburger / Side Nav
+    const hamburger = document.getElementById('hamburger');
+    const sideNav = document.getElementById('sideNav');
+    const sideNavOverlay = document.getElementById('sideNavOverlay');
+    const sideNavClose = document.getElementById('sideNavClose');
+
+    function openSideNav() {
+        sideNav.classList.add('open');
+        sideNavOverlay.classList.add('open');
+    }
+
+    function closeSideNav() {
+        sideNav.classList.remove('open');
+        sideNavOverlay.classList.remove('open');
+    }
+
+    hamburger.addEventListener('click', openSideNav);
+    sideNavClose.addEventListener('click', closeSideNav);
+    sideNavOverlay.addEventListener('click', closeSideNav);
 });

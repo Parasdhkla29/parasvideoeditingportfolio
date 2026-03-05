@@ -742,7 +742,140 @@ section {
     transition-delay: 0.3s;
 }
 
+/* Hamburger Button */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    z-index: 1100;
+}
+
+.hamburger span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background-color: var(--text-main);
+    border-radius: 2px;
+    transition: var(--transition);
+}
+
+/* Side Nav */
+.side-nav {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 280px;
+    height: 100vh;
+    background: #0c0c10;
+    border-left: 1px solid var(--border-color);
+    z-index: 2000;
+    padding: 2.5rem 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    transform: translateX(100%);
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.side-nav.open {
+    transform: translateX(0);
+}
+
+.side-nav-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1999;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+
+.side-nav-overlay.open {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.side-nav-close {
+    align-self: flex-end;
+    background: none;
+    border: none;
+    color: var(--text-main);
+    font-size: 1.4rem;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+    padding: 4px;
+}
+
+.side-nav-close:hover {
+    opacity: 1;
+}
+
+.side-nav-logo {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 1.4rem;
+    letter-spacing: 2px;
+    color: var(--text-main);
+}
+
+.side-nav-logo span {
+    color: var(--accent);
+}
+
+.side-nav-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+    margin-top: 1rem;
+}
+
+.side-nav-links a {
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.7;
+    transition: var(--transition);
+}
+
+.side-nav-links a:hover {
+    opacity: 1;
+}
+
+.side-nav-links a.btn-primary {
+    opacity: 1;
+    display: inline-block;
+    padding: 0.9rem 2rem;
+    font-size: 0.9rem;
+    color: var(--bg-dark);
+    margin-top: 0.5rem;
+}
+
+.side-nav-links a.btn-primary:hover {
+    color: white;
+}
+
 /* Responsive */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+}
+
 @media (max-width: 1000px) {
     .hero {
         flex-direction: column;
